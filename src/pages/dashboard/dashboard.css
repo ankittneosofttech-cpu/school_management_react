@@ -1,0 +1,58 @@
+.dashboard {
+   flex:1;
+    display: flex;
+    padding: 0 50px;
+    margin-top: 5%;
+    flex-direction: column;
+    text-align: left;
+}
+
+.dashboard-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 70px;
+    text-align: left;
+}
+
+.dashboard-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.card-icon {
+    width: 40px;
+    height: 40px;
+    background: #eef4ff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #20367b;
+    font-size: 20px;
+}
+
+.card-content h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #3f3f46;
+    gap: 5px
+}
+
+.card-content h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #3f3f46;
+    gap:5px
+}
+
+.card-content p {
+    margin-top: 10px;
+    width: 500px;
+    color: #666;
+    line-height: 1;
+    font-size: 14px;
+}

@@ -1,0 +1,31 @@
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.input-wrapper label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-wrapper input {
+    height: 45px;
+    padding: 0 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+.input-wrapper input:focus {
+    border-color: #2f80ed;
+}
+
+.error-text {
+    color: red;
+    font-size: 13px;
+    margin-top: 6px;
+    align-self: flex-start;
+}

@@ -1,0 +1,33 @@
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px
+}
+
+.table thead {
+    /* background: white; */
+}
+
+.table th {
+    text-align: left;
+    padding: 18px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.table td {
+    padding: 18px;
+    text-align: left;
+}
+
+.table tbody tr:nth-child(even) {
+    background: #F3F8FE;
+}
+
+.table tbody tr {
+    transition: .2s;
+}
+
+.table tbody tr:hover {
+    background: #edf5ff;
+}

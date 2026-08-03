@@ -1,0 +1,70 @@
+/* Teacher Name Cell */
+
+.teacher {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.teacher img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f3f4f6;
+}
+
+.teacher span {
+  font-size: 15px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Optional */
+
+.teacher:hover span {
+  color: red;
+}
+
+/* Table */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background: white;
+}
+
+.table thead tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table th {
+  padding: 18px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.table td {
+  padding: 16px 18px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #f8fbff;
+}
+
+.table tbody tr:hover {
+  background: #eef6ff;
+  transition: 0.25s;
+}
+
+/* Responsive */
+
+.table {
+  overflow: hidden;
+  border-radius: 10px;
+}

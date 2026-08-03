@@ -1,0 +1,52 @@
+
+.main-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 52px;
+    margin-top: 3%;
+}
+.filter-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 16%;
+    height: 52px;
+    padding: 0 18px;
+    background: #fff;
+}
+
+.filter-container h4 {
+    color: #C4C4C4;
+    font-size: 14px;
+}
+.search-container {
+    display: flex;
+    align-items: center;
+    /* gap: 10px; */
+    width: 100%;
+    height: 52px;
+    padding: 0 18px;
+    background: #FCFAFA;
+    border: 0.5px solid #ececec;
+    /* border-radius: 10px; */
+    /* margin-top: 5%; */
+}
+
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: transparent;
+}
+
+.search-icon {
+
+    color: #999;
+
+    font-size: 22px;
+
+}

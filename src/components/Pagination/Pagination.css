@@ -1,0 +1,57 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+   /* margin-bottom: 20; */
+   margin-top: 30;
+}
+
+/* Scrollable page numbers */
+.page-numbers {
+    display: flex;
+    gap: 8px;
+    max-width: 350px;
+    /* Adjust as needed */
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 5px;
+}
+
+/* Hide scrollbar (Chrome, Edge, Safari) */
+.page-numbers::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar (Firefox) */
+.page-numbers {
+    scrollbar-width: none;
+}
+
+.pagination button {
+    min-width: 40px;
+    height: 40px;
+
+    border: 1px solid #ddd;
+    background: white;
+
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+    background: #4f9cf9;
+    color: white;
+}
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.active-page {
+    background: #4f9cf9 !important;
+    color: white;
+}

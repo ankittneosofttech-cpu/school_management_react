@@ -1,0 +1,211 @@
+/* Teacher Name Cell */
+
+
+.student-page {
+    display: flex;
+    /* gap: 30px; */
+    flex: 1;
+    /* background-color: red; */
+}
+
+.teacher {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.teacher img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f3f4f6;
+}
+
+.teacher span {
+    font-size: 15px;
+    font-weight: 500;
+    color: #374151;
+}
+
+/* Optional */
+
+.teacher:hover span {
+    color: #4f9cf9;
+}
+
+/* Table */
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: white;
+}
+
+.table thead tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table th {
+    padding: 18px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.table td {
+    padding: 16px 18px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.table tbody tr:nth-child(even) {
+    background: #f8fbff;
+}
+
+.table tbody tr:hover {
+    background: #eef6ff;
+    transition: 0.25s;
+}
+
+/* Responsive */
+
+.table {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+.right-view {
+    /* width: 300px; */
+    flex: 0.2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    /* background-color: blue; */
+    /* justify-content: flex-end; */
+
+}
+
+.left-view {
+    flex: 0.8;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20;
+}
+
+.studentImage {
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+    object-fit: cover;
+    /* background-color: red; */
+
+}
+
+.right-view h2 {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #1A1A1A;
+    font-weight: 700;
+
+}
+
+.icon-containers {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.icon-containers button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 8px;
+    background: #eef3ff;
+    color: #243b84;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.icon-containers button:hover {
+    background: #4a90e2;
+    color: white;
+}
+
+
+.about-view {
+    flex: 0.8;
+    text-align: left;
+}
+
+.about-view h3 {
+    /* margin-bottom: 15px; */
+    color: #1A1A1A;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.about_text {
+    color: #A7A7A7;
+    line-height: 18px;
+    font-size: 14px;
+}
+
+.teacher-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 5%;
+}
+
+.info-box span {
+    color: #1A1A1A;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.info-box h4 {
+    margin-top: 5px;
+    color: #A7A7A7;
+    font-size: 14px;
+}
+
+.same-people {
+    margin-top: 20px;
+}
+
+.same-people h4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #1A1A1A;
+}
+
+.avatar_group {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    margin-top: 10px;
+}
+
+.avatars {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: -12px;
+    border: 3px solid white;
+}
+
+.more_text {
+    margin-left: 16px;
+    color: #4a90e2;
+    font-weight: 600;
+    font-size: 16px;
+
+}
